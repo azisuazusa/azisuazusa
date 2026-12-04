@@ -17,7 +17,7 @@ Software Engineer in Jakarta, building backend systems in Go. Currently at [FLIK
 
 **Before: Kitabisa.com** (2019 – 2025)
 
-- Built an automatic donation system (daily, weekly or monthly, including the 5 AM "sedekah subuh" slot) and scaled it: 30k donations first took 2 hours; with RabbitMQ and batching with goroutines, 80k now run in 1 hour.
+- Built an automatic donation system (daily, weekly or monthly, including the 5 AM "sedekah subuh" slot) and scaled it: 30k donations first took 2 hours; asynchronous processing with RabbitMQ handled 80k in 1.5 hours; early execution of steps plus batching with goroutines brought the run down to 1 hour.
 - Designed a notification service across multiple providers, with retries and logging.
 - Built a centralized key-value configuration system with a dashboard for real-time config changes without deployments; developed Kitabisa Saling Jaga, a Sharia insurance platform.
 - Started there on Android, moving the app from React Native to Kotlin. → [Kitabisa work](https://azis.works/kitabisa/)
